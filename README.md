@@ -163,3 +163,7 @@ Version 1.3. Built and tested on Linux: the logic tests pass, the pictures
 are drawn by the same code the app uses, and partial redraws are checked
 against full redraws. It hasn't been run on Windows while it was being
 built, so how it feels on your PC is the real test.
+
+## Download
+
+[**GlassIslandPC-1.3.exe**](downloads/GlassIslandPC-1.3.exe) (1.7M). Download it on Windows and run it. If SmartScreen warns you, choose More info, then Run anyway.
